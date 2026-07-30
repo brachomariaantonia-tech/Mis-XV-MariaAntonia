@@ -1,0 +1,424 @@
+/* ========================= */
+/* CONFIGURACIÓN GENERAL */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#140000;
+    color:white;
+    font-family:"Poppins",sans-serif;
+    overflow-x:hidden;
+}
+
+section{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:80px 25px;
+}
+
+/* ========================= */
+/* LÍNEA DECORATIVA */
+/* ========================= */
+
+.linea{
+    width:220px;
+    height:1px;
+    background:#d4af37;
+    margin:25px 0;
+}
+
+/* ========================= */
+/* PORTADA */
+/* ========================= */
+
+#inicio{
+    background:linear-gradient(
+        180deg,
+        #120000 0%,
+        #300000 50%,
+        #120000 100%
+    );
+}
+
+.monograma{
+    font-family:"Cormorant Garamond",serif;
+    font-size:110px;
+    color:#d4af37;
+    letter-spacing:8px;
+}
+
+#inicio h1{
+    font-family:"Cormorant Garamond",serif;
+    font-size:60px;
+    font-weight:600;
+}
+
+#inicio h3{
+    font-family:"Cormorant Garamond",serif;
+    color:#d4af37;
+    letter-spacing:6px;
+    font-size:34px;
+    margin-top:10px;
+}
+
+.fecha,
+.hora{
+    margin-top:10px;
+    letter-spacing:3px;
+}
+
+#abrir{
+    margin-top:45px;
+    padding:18px 45px;
+    background:transparent;
+    border:1px solid #d4af37;
+    color:#d4af37;
+    border-radius:40px;
+    cursor:pointer;
+    transition:.3s;
+    letter-spacing:3px;
+}
+
+#abrir:hover{
+    background:#d4af37;
+    color:#220000;
+}
+
+/* ========================= */
+/* BIENVENIDA */
+/* ========================= */
+
+#bienvenida{
+    background:#190101;
+}
+
+#bienvenida h2{
+    font-family:"Cormorant Garamond",serif;
+    color:#d4af37;
+    font-size:52px;
+    max-width:750px;
+}
+
+.frase{
+    margin-top:30px;
+    max-width:700px;
+    line-height:1.9;
+    font-size:21px;
+}
+
+.contador{
+    margin-top:70px;
+}
+
+.titulo-contador{
+    color:#d4af37;
+    letter-spacing:8px;
+}
+
+#dias{
+    font-family:"Cormorant Garamond",serif;
+    font-size:140px;
+    margin:10px 0;
+}
+
+.texto-dia{
+    color:#d4af37;
+    letter-spacing:8px;
+}
+
+.tiempo{
+    margin-top:25px;
+    font-size:22px;
+}
+
+.fecha-evento{
+    margin-top:45px;
+    color:#d4af37;
+}
+/* ========================= */
+/* UBICACIÓN */
+/* ========================= */
+
+#ubicacion{
+    background:#140000;
+}
+
+#ubicacion .icono{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+#ubicacion h2{
+    font-family:"Cormorant Garamond",serif;
+    font-size:52px;
+    color:#d4af37;
+    margin-bottom:20px;
+}
+
+.lugar{
+    font-family:"Cormorant Garamond",serif;
+    font-size:34px;
+    margin-bottom:20px;
+}
+
+.descripcion{
+    max-width:650px;
+    line-height:1.8;
+    font-size:18px;
+    margin-bottom:40px;
+}
+
+#mapa{
+    padding:16px 40px;
+    background:transparent;
+    border:1px solid #d4af37;
+    color:#d4af37;
+    border-radius:40px;
+    letter-spacing:2px;
+    opacity:.6;
+    cursor:not-allowed;
+}
+
+/* ========================= */
+/* CÓDIGO DE VESTIMENTA */
+/* ========================= */
+
+#vestimenta{
+    background:#190101;
+}
+
+#vestimenta .icono{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+#vestimenta h2{
+    font-family:"Cormorant Garamond",serif;
+    font-size:52px;
+    color:#d4af37;
+    margin-bottom:25px;
+}
+
+.dress{
+    font-family:"Cormorant Garamond",serif;
+    font-size:40px;
+    letter-spacing:2px;
+}
+
+/* ========================= */
+/* REGALOS */
+/* ========================= */
+
+#regalos{
+    background:#140000;
+}
+
+#regalos .icono{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+#regalos h2{
+    font-family:"Cormorant Garamond",serif;
+    font-size:52px;
+    color:#d4af37;
+    margin-bottom:25px;
+}
+
+.texto-regalo{
+    max-width:650px;
+    line-height:1.8;
+    font-size:18px;
+    margin-bottom:18px;
+}
+
+.alias-titulo{
+    margin-top:30px;
+    color:#d4af37;
+    letter-spacing:4px;
+    font-size:18px;
+}
+
+#alias{
+    font-family:"Cormorant Garamond",serif;
+    font-size:38px;
+    margin:15px 0 30px;
+}
+
+#copiarAlias{
+    padding:16px 40px;
+    background:transparent;
+    border:1px solid #d4af37;
+    color:#d4af37;
+    border-radius:40px;
+    cursor:pointer;
+    transition:.3s;
+    letter-spacing:2px;
+}
+
+#copiarAlias:hover{
+    background:#d4af37;
+    color:#220000;
+}
+
+#mensajeCopiado{
+    margin-top:18px;
+    color:#d4af37;
+    height:24px;
+}
+/* ========================= */
+/* CONFIRMAR ASISTENCIA */
+/* ========================= */
+
+#confirmacion{
+    background:#190101;
+}
+
+#confirmacion .icono{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+#confirmacion h2{
+    font-family:"Cormorant Garamond",serif;
+    font-size:52px;
+    color:#d4af37;
+    margin-bottom:25px;
+}
+
+.confirmacion-texto{
+    max-width:650px;
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:40px;
+}
+
+#whatsapp{
+    padding:16px 40px;
+    background:transparent;
+    border:1px solid #d4af37;
+    color:#d4af37;
+    border-radius:40px;
+    cursor:pointer;
+    transition:.3s;
+    letter-spacing:2px;
+}
+
+#whatsapp:hover{
+    background:#d4af37;
+    color:#220000;
+}
+
+/* ========================= */
+/* DESPEDIDA */
+/* ========================= */
+
+#despedida{
+    background:#140000;
+}
+
+#despedida h2{
+    font-family:"Cormorant Garamond",serif;
+    font-size:58px;
+    color:#d4af37;
+    margin-bottom:25px;
+}
+
+.frase-final{
+    max-width:650px;
+    font-size:20px;
+    line-height:1.9;
+    margin-bottom:35px;
+}
+
+#despedida h3{
+    font-family:"Cormorant Garamond",serif;
+    font-size:42px;
+    color:white;
+}
+
+/* ========================= */
+/* CELULAR */
+/* ========================= */
+
+@media (max-width:768px){
+
+    .monograma{
+        font-size:85px;
+    }
+
+    #inicio h1{
+        font-size:42px;
+    }
+
+    #inicio h3{
+        font-size:24px;
+    }
+
+    #bienvenida h2,
+    #ubicacion h2,
+    #vestimenta h2,
+    #regalos h2,
+    #confirmacion h2,
+    #despedida h2{
+        font-size:38px;
+    }
+
+    #dias{
+        font-size:95px;
+    }
+
+    .frase,
+    .descripcion,
+    .texto-regalo,
+    .confirmacion-texto,
+    .frase-final{
+        font-size:17px;
+    }
+
+    .dress,
+    #alias,
+    .lugar{
+        font-size:30px;
+    }
+
+    #abrir,
+    #mapa,
+    #copiarAlias,
+    #whatsapp{
+        width:100%;
+        max-width:300px;
+    }
+
+}
+/* ========================= */
+/* ANIMACIONES */
+/* ========================= */
+
+.oculto{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:all .8s ease;
+
+}
+
+.visible{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
